@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+   <html lang="en">
+   <head>
+       <meta charset="UTF-8">
+       <meta name="viewport" content="width=device-width, initial-scale=1.0">
+       <title>CineFind - Login/Signup</title>
+       <link href="https://fonts.googleapis.com/css2?family=Caudex:wght@400;700&display=swap" rel="stylesheet">
+       <link rel="stylesheet" href="styles.css">
+   </head>
+   <body>
+       <!-- Login Page -->
+       <div id="loginPage" class="auth-page">
+           <div class="auth-container">
+               <div class="auth-card">
+                   <h1 class="auth-title">CineFind</h1>
+                   <p class="auth-subtitle">Discover Your Next Favorite Movie</p>
+                   <form id="loginForm" class="auth-form">
+                       <div class="form-group">
+                           <input type="text" id="loginUsername" placeholder="Username" required>
+                       </div>
+                       <div class="form-group">
+                           <input type="password" id="loginPassword" placeholder="Password" required>
+                       </div>
+                       <button type="submit" class="auth-btn">Sign In</button>
+                       <p class="auth-switch">Don't have an account? <a href="#" id="showSignup">Sign up</a></p>
+                   </form>
+               </div>
+           </div>
+       </div>
+
+       <!-- Signup Page -->
+       <div id="signupPage" class="auth-page" style="display: none;">
+           <div class="auth-container">
+               <div class="auth-card">
+                   <h1 class="auth-title">Join CineFind</h1>
+                   <p class="auth-subtitle">Create Your Movie Discovery Account</p>
+                   <form id="signupForm" class="auth-form">
+                       <div class="form-group">
+                           <input type="text" id="signupUsername" placeholder="Choose Username" required>
+                       </div>
+                       <div class="form-group">
+                           <input type="password" id="signupPassword" placeholder="Create Password" required>
+                       </div>
+                       <button type="submit" class="auth-btn">Create Account</button>
+                       <p class="auth-switch">Already have an account? <a href="#" id="showLogin">Sign in</a></p>
+                   </form>
+               </div>
+           </div>
+       </div>
+
+       <!-- Toast Notifications -->
+       <div id="toastContainer" class="toast-container"></div>
+
+       <script src="auth.js"></script>
+   </body>
+   </html>
